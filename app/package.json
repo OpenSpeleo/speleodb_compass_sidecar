@@ -2,10 +2,6 @@
   "name": "speleodb-compass-sidecar-ui",
   "private": true,
   "type": "module",
-  "packageManager": "bun@1.4.2",
-  "engines": {
-    "bun": "1.4.2"
-  },
   "scripts": {
     "build": "tsc --noEmit && bun run scripts/build.ts",
     "build:release": "tsc --noEmit && bun run scripts/build.ts --release",
